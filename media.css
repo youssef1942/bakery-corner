@@ -416,7 +416,7 @@ color: var(--gold-color);
 
 
 .card .title {
-    font-size: 40;
+    font-size: 40px;
 }
 .card .details {
     font-size: 25px;
@@ -652,7 +652,7 @@ color: var(--gold-color);
  .cards{
     display: grid;
     grid-template-columns: repeat(3 , 1fr);
-    /* background: forestgreen; */
+
     width: 90%;
     margin: 50px auto ;
 }
@@ -902,7 +902,7 @@ color: var(--gold-color);
     display: grid;
     grid-template-columns: repeat(3 , 1fr);
     width: 90%;
-    margin: 50px 10px ;
+    margin: 50px auto ;
 }
  .cards .card{
     width: 400px;

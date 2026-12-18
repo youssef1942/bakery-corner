@@ -35,7 +35,7 @@ html, body {
 body{
     background: #1b1818;
     position: relative;
-    padding-bottom: 20px;
+    padding-bottom: 90px;
     overflow: hidden;
 }
 #order i{
@@ -98,6 +98,7 @@ header .box {
     width: 100%;
     display: block;
 }
+
 
 .drop-dowen a:last-child {
     border-bottom: none;
