@@ -407,3 +407,290 @@ header .nav h2{
         border-radius: 20px;
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== ألوان وخطوط من نفس موقع Bakery Corner ===== */
+:root {
+  --bc-gold: var(--gold-color, #e7cf95);
+  --bc-cream: var(--crame-color, #f3ede0);
+  --bc-bg: #1b1818;          /* خلفية الموقع */
+  --bc-bg-2: #252222;        /* خلفية القائمة المنسدلة */
+  --bc-brown: #523a2c;       /* لون الكاردات */
+  --bc-brown-dark: #422f24;  /* لون نص زرار الواتساب */
+  --bc-btn: #503c31;         /* لون زرار add to cart */
+  --bc-gold-deep: #9b7f50;   /* حدود الهيدر */
+  --bc-star: #FFD700;
+
+  /* مكان الأيقونة: فوق زرار "اطلب على واتساب" (ارتفاعه 50px + 10px من تحت) */
+  --bc-bottom: 72px;
+  --bc-side: 5%;
+}
+
+/* ===== أيقونة السلة العايمة ===== */
+#bc-fab {
+  position: fixed;
+  bottom: var(--bc-bottom);
+  left: var(--bc-side);
+  z-index: 11;
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: 15px;
+  border: 3px solid var(--bc-gold);
+  background: var(--bc-brown);
+  color: var(--bc-gold);
+  font-family: var(--medium-font, inherit);
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 7px 7px 10px #000;
+  transition: .3s;
+}
+#bc-fab.bc-has-items { display: inline-flex; }
+#bc-fab:hover { background: var(--bc-btn); transform: translateY(-5px); }
+#bc-fab i { font-size: 22px; color: var(--bc-star); }
+
+.bc-badge {
+  position: absolute;
+  top: -12px;
+  right: -10px;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 6px;
+  border-radius: 13px;
+  border: 2px solid var(--bc-gold);
+  background: var(--bc-cream);
+  color: var(--bc-brown-dark);
+  font-family: var(--bold-font, inherit);
+  font-size: 14px;
+  line-height: 22px;
+  text-align: center;
+}
+.bc-fab-total { font-family: var(--bold-font, inherit); }
+
+#bc-fab.bc-bump { animation: bc-bump .35s ease; }
+@keyframes bc-bump {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* ===== النافذة ===== */
+#bc-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, .75);
+}
+#bc-overlay.bc-open { display: flex; }
+body.bc-lock { overflow: hidden; }
+
+.bc-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bc-bg-2);
+  color: var(--bc-cream);
+  border: 3px solid var(--bc-gold);
+  border-radius: 25px;
+  box-shadow: 7px 7px 10px #000;
+  overflow: hidden;
+  direction: rtl;
+  font-family: var(--medium-font, inherit);
+}
+
+.bc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: linear-gradient(to bottom, #141111 60%, #252222);
+  border-bottom: 2px solid var(--bc-gold-deep);
+}
+.bc-head h3 {
+  font-family: var(--bold-font, inherit);
+  font-weight: normal;
+  font-size: 26px;
+  color: var(--bc-gold);
+}
+.bc-close {
+  border: none;
+  background: none;
+  color: var(--bc-gold);
+  font-size: 34px;
+  line-height: 1;
+  cursor: pointer;
+  transition: .3s;
+}
+.bc-close:hover { color: var(--bc-cream); transform: scale(1.15); }
+
+/* ===== الحاجات ===== */
+.bc-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 16px;
+}
+.bc-empty {
+  text-align: center;
+  padding: 35px 0;
+  color: var(--bc-gold);
+  font-size: 18px;
+}
+
+.bc-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: var(--bc-brown);
+  border: 2px solid var(--bc-gold);
+  border-radius: 18px;
+}
+.bc-item img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.bc-info { flex: 1; min-width: 0; }
+.bc-name {
+  font-family: var(--bold-font, inherit);
+  font-size: 18px;
+  color: var(--bc-cream);
+}
+.bc-details {
+  font-family: var(--regular-font, inherit);
+  font-size: 12px;
+  color: var(--bc-gold);
+  opacity: .8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.bc-price {
+  margin-top: 2px;
+  font-family: var(--bold-font, inherit);
+  color: var(--bc-gold);
+}
+
+.bc-qty { display: flex; align-items: center; gap: 8px; }
+.bc-qty button {
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--bc-gold);
+  border-radius: 50%;
+  background: var(--bc-btn);
+  color: var(--bc-star);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition: .3s;
+}
+.bc-qty button:hover { background: var(--bc-gold); color: var(--bc-brown-dark); }
+.bc-qty span {
+  min-width: 20px;
+  text-align: center;
+  font-family: var(--bold-font, inherit);
+  color: var(--bc-cream);
+}
+
+.bc-remove {
+  border: none;
+  background: none;
+  color: var(--bc-gold);
+  font-size: 16px;
+  cursor: pointer;
+  opacity: .7;
+  transition: .3s;
+}
+.bc-remove:hover { opacity: 1; color: #e57373; }
+
+/* ===== الفوتر ===== */
+.bc-foot {
+  padding: 14px 20px 18px;
+  border-top: 2px solid var(--bc-gold-deep);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bc-total {
+  font-size: 20px;
+  color: var(--bc-gold);
+}
+.bc-total strong {
+  font-family: var(--bold-font, inherit);
+  font-weight: normal;
+  color: var(--bc-cream);
+}
+
+/* نفس شكل زرار "اطلب على واتساب" الأساسي */
+.bc-send {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  border-radius: 15px;
+  border: 3px solid var(--bc-gold);
+  background: var(--bc-cream);
+  color: var(--bc-brown-dark);
+  font-family: var(--medium-font, inherit);
+  font-size: 22px;
+  cursor: pointer;
+  transition: .3s;
+}
+.bc-send i { font-size: 30px; }
+.bc-send:hover { background: var(--bc-gold); transform: translateY(-3px); }
+
+.bc-clear {
+  border: none;
+  background: none;
+  color: var(--bc-gold);
+  opacity: .7;
+  font-family: var(--regular-font, inherit);
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.bc-clear:hover { opacity: 1; }
+
+/* سكرول بار على لون الموقع */
+.bc-items::-webkit-scrollbar { width: 8px; }
+.bc-items::-webkit-scrollbar-track { background: transparent; }
+.bc-items::-webkit-scrollbar-thumb { background: var(--bc-gold-deep); border-radius: 4px; }
