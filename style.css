@@ -38,6 +38,10 @@ body{
     padding-bottom: 90px;
     overflow: hidden;
 }
+button{
+    cursor: pointer;
+    border: 3px solid var(--gold-color);
+}
 #order i{
     font-size: 35px;
 }
@@ -406,4 +410,39 @@ header .nav h2{
     height: 300px;
         border-radius: 20px;
 
+}
+
+.order-bar{
+    width: 200px;
+    height: 70px;
+    background:  #523A2C;
+    border-radius: 25px;
+    position: fixed;
+    bottom: 20px;
+    left: 50px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    color:var(--gold-color);
+    font-size: 25px;
+    gap: 10px;
+    border: 4px solid var(--gold-color);
+    font-family: var(--regular-font);
+}
+.num{
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    font-size: 20px;
+    padding: 5px;
+    background: var(--crame-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #523A2C;
+    font-weight: bold;
 }
