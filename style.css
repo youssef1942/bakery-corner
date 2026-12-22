@@ -227,13 +227,15 @@ header .nav h2{
     color: var(--gold-color);
     font-family: var(--bold-font);
 }
+.details-sec{
+    text-align: center;
+    margin-top: 20px;
+}
   .cards{
    display: flex;
    flex-direction: column;
    gap: 25px;
-   /* margin: 0 auto 15px; */
    width: 100%;
-   max-width: 1000px;
 }
   .cards .card:hover {
       transform: translateY(-10px);
@@ -465,3 +467,7 @@ header .nav h2{
     color: #523A2C;
     font-weight: bold;
 }
+ .hr-end{
+    width: 100% !important;
+    margin-bottom: 50px !important;
+} 

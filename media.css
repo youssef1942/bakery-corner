@@ -158,6 +158,10 @@ body{
         height: 400px;
         border-radius: 20px;
     }
+    .cards{
+        grid-template-columns: repeat(2 , 1fr);
+        padding: 30px;
+    }
 }
 
 
@@ -309,6 +313,9 @@ body{
         gap: 30px;
         margin: auto;
         padding: 20px;
+    }
+    .cards{
+        grid-template-columns: repeat(4 , 1fr);
     }
     
 }
