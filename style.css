@@ -1,6 +1,8 @@
  :root{
     --gold-color:#e7cf95;
     --crame-color:#f3ede0;
+    --choco1 :#1B1818;
+    --choco2 :#523A2C;
     --bold-font:bold;
     --regular-font:regular;
     --medium-font:medium;
@@ -471,3 +473,82 @@ header .nav h2{
     width: 100% !important;
     margin-bottom: 50px !important;
 } 
+
+.order-tabel{
+    width: 70%;
+    background: teal;
+    margin: auto;
+    position: fixed;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    border: 2px solid var(--gold-color);
+    z-index: 100;
+    padding: 10px;
+}
+.order-tabel i{
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 25px;
+    width: 30px;
+    height: 30px;
+    /* background: #523A2C; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: #523A2C;
+    cursor: pointer;
+}
+.order-tabel .talabaty{
+    font-size: 20px;
+}
+.order-tabel .orders{
+    background: #523A2C;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.order-tabel .orders .talab{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+.order-tabel .orders .talab img{
+    width: 60px;
+}
+.order-tabel .orders .talab .name{
+
+}
+.order-tabel .orders .talab .price{
+
+}
+.order-tabel .orders .talab .plus{
+
+}
+.order-tabel .orders .talab .minus{
+
+}
+.order-tabel .orders .total{
+
+}
+.order-tabel .clear{
+
+}
+/* .order-tabel  .bg{
+    position: absolute;
+    right: 50%;
+    width: 100vmax;
+    height: 100vmax;
+    background: rgba(102, 51, 153, 0.322);
+    z-index: -1;
+    transform: translate(50%);
+} */
